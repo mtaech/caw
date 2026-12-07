@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="60 60 530 530" width="100%" height="100%">
   <!-- Small-size crop of caw.svg for in-app branding (titlebar, sidebar, nav rows).
-       16-24px cannot carry the full 800x600 composition, so this file reuses the
-       same artwork windows and zooms on the vinyl "C" + crow head. Keep the
-       artwork below in sync with caw.svg; only the viewBox differs. -->
+       16-24px cannot carry the full 800x800 composition, so this file reuses the
+       same artwork and zooms on the vinyl "C" + crow head. Keep the artwork
+       below in sync with caw.svg; only the viewBox/centering transform differs. -->
 
   <defs>
     <!-- 黑膠唱片同心圓紋理裁剪區（左上與右下象限） -->
